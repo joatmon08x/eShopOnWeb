@@ -68,5 +68,10 @@
     <PackageVersion Include="MSTest.TestAdapter" Version="3.2.2" />
     <PackageVersion Include="MSTest.TestFramework" Version="3.2.2" />
     <PackageVersion Include="coverlet.collector" Version="6.0.2" />
+    <!-- BDD / characterization (test-only) -->
+    <PackageVersion Include="Reqnroll" Version="2.4.1" />
+    <PackageVersion Include="Reqnroll.xUnit" Version="2.4.1" />
+    <PackageVersion Include="Reqnroll.Tools.MsBuild.Generation" Version="2.4.1" />
+    <PackageVersion Include="Xunit.SkippableFact" Version="1.4.13" />
   </ItemGroup>
 </Project>
