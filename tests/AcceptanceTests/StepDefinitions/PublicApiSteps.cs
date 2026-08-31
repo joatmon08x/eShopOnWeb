@@ -98,11 +98,16 @@ public sealed class PublicApiSteps
         _ctx.SetLastApiBody(body);
     }
 
-    [Then(@"the authenticate result should be (true|false)")]
-    public void ThenTheAuthenticateResultShouldBe(string expected)
+    [Then(@"the authenticate result should be true")]
+    public void ThenTheAuthenticateResultShouldBeTrue()
     {
-        var expectedBool = bool.Parse(expected);
-        Assert.Equal(expectedBool, _ctx.Get<bool>("AuthenticateResult"));
+        Assert.True(_ctx.Get<bool>("AuthenticateResult"));
+    }
+
+    [Then(@"the authenticate result should be false")]
+    public void ThenTheAuthenticateResultShouldBeFalse()
+    {
+        Assert.False(_ctx.Get<bool>("AuthenticateResult"));
     }
 
     [Then(@"I should receive an API token")]

@@ -1,0 +1,3 @@
+# Reqnroll MSBuild generation (regenerated on build)
+Features/**/*.feature.cs
+*.feature.cs
